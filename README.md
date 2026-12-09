@@ -2,6 +2,10 @@
 
 A sleek, responsive project management dashboard built with **React**, **Vite**, and **Tailwind CSS** (v4), following Module 2 React interactivity principles (state management, immutable object/array updates, event handling, and component-driven architecture).
 
+## Screenshot
+
+![Project Hub UI](./public/assets/UI.png)
+
 ## Features
 
 - **Live Project Summary**: Real-time overview of Total Projects, Pending Projects, Completed Projects, and Total Budget (dynamically calculated from unit budget × quantity).
